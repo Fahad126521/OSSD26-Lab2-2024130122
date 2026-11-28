@@ -15,6 +15,7 @@ import java.util.*;
  *
  */
 
+// Code review by Yousef (2024130116): 修复正确，测试充分。建议：单线程场景下可将 StringBuffer 改为 StringBuilder，效率更高。
 class Solution {
     public String multiply(String num1, String num2) {
         if (num1.equals("0") || num2.equals("0")) {
